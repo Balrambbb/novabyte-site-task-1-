@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyBrand | Complete Website</title>
+
+<!-- CSS LINK -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="navbar">
+    <div class="logo">NovaByte</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-btn" id="menuBtn">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Build Your Future With Us</h1>
+        <p>Innovative Digital Solutions</p><br>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Who We Are</h2>
+    <p>
+        We are a creative digital agency focused on modern,
+        responsive and high-performance websites.
+    </p>
+
+    <div class="image-section">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>Deliver quality digital products.</p>
+        </div>
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>Become a global digital leader.</p>
+        </div>
+        <div class="card">
+            <h3>Our Values</h3>
+            <p>Trust, Quality & Innovation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="dark">
+    <h2>Our Services</h2>
+    <p>Web Development | UI/UX | Branding | Marketing</p>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+    <h2>Our Team</h2>
+    <p>
+        A team of experienced developers, designers and strategists.
+    </p>
+
+    <div class="image-section">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7">
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="dark">
+    <h2>Our Achievements</h2>
+    <div class="stats">
+        <div class="stat">150+ Projects</div>
+        <div class="stat">100+ Clients</div>
+        <div class="stat">5+ Years Experience</div>
+        <div class="stat">24/7 Support</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="cta" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: bkiam36@gmail.com</p>
+</section>
+
+<footer>
+    © 2025 MyBrand | All Rights Reserved
+</footer>
+
+<!-- JS -->
+<script>
+window.addEventListener("scroll",()=>{
+    document.getElementById("navbar")
+    .classList.toggle("scrolled",window.scrollY>50);
+});
+document.getElementById("menuBtn").onclick=()=>{
+    document.getElementById("navLinks").classList.toggle("show");
+};
+</script>
+
+</body>
+</html>
